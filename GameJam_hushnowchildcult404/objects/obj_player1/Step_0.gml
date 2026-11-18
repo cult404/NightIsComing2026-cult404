@@ -53,7 +53,7 @@ y += ySpeed;
 
 shift = keyboard_check(vk_lshift);
 if shift = true {
-	moveSpeed = 4;
+	moveSpeed = 2.5;
 } else {
 moveSpeed = 1;
 }

@@ -8,7 +8,7 @@ if place_meeting(x, y, obj_player1) and keyboard_check_pressed(vk_enter) and isI
 	//room_goto()
 }
 
-}
+
 if isInteracted = true {
 	
 	

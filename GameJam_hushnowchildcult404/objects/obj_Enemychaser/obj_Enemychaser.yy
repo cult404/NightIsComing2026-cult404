@@ -27,13 +27,15 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[],
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"roomvar","filters":[],"listItems":[],"multiselect":false,"name":"roomvar","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
+  ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_warpdoor",
-    "path":"sprites/spr_warpdoor/spr_warpdoor.yy",
+    "name":"spr_joseph",
+    "path":"sprites/spr_joseph/spr_joseph.yy",
   },
   "spriteMaskId":null,
   "visible":true,
