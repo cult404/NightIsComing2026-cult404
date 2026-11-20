@@ -18,6 +18,7 @@
     {"name":"inst_360A4BDF","path":"rooms/rm_kidbedroom/rm_kidbedroom.yy",},
     {"name":"inst_7D648341","path":"rooms/rm_kidbedroom/rm_kidbedroom.yy",},
     {"name":"inst_A3AB1D3","path":"rooms/rm_kidbedroom/rm_kidbedroom.yy",},
+    {"name":"inst_34FEC1A4","path":"rooms/rm_kidbedroom/rm_kidbedroom.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -41,6 +42,7 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":2.0,"x":160.0,"y":176.0,},
         {"$GMRInstance":"v4","%Name":"inst_7D648341","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7D648341","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":4.0,"x":176.0,"y":128.0,},
         {"$GMRInstance":"v4","%Name":"inst_A3AB1D3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_A3AB1D3","objectId":{"name":"obj_vertwall","path":"objects/obj_vertwall/obj_vertwall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":4.0,"x":176.0,"y":128.0,},
+        {"$GMRInstance":"v4","%Name":"inst_34FEC1A4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_34FEC1A4","objectId":{"name":"obj_childinator","path":"objects/obj_childinator/obj_childinator.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":136.0,"y":120.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_4B1F61FA","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_4B1F61FA","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_bed","path":"sprites/spr_bed/spr_bed.yy",},"x":176.0,"y":64.0,},

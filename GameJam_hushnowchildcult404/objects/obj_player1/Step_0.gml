@@ -89,7 +89,7 @@ if upMove = true { //IT ALL WORKS IM SO HAPPY RIGHT NOW EVERYTHING IS GREAT AND 
 }
 	
 	
-if input != lastInput //sprite animations stuff
+if input != lastInput and !instance_exists(obj_childinator) //sprite animations stuff
 {
 	if input != 0{
 		if input == 1 {//we walking right
@@ -109,6 +109,43 @@ if input != lastInput //sprite animations stuff
 	}
 lastInput = input;
 }
+if input != lastInput and instance_exists(obj_childinator) //child sprite animations stuff
+{
+	if input != 0{
+		if input == 1 {//we walking right
+		sprite_index = spr_CHILDRmove; //walk
+		facingDir = 1
+			} else {
+			if input == -1 {//we walking left
+			sprite_index = spr_CHILDLmove; //walk
+			facingDir = -1;
+			
+			}
+		}
+	} else if facingDir = 1 {
+		sprite_index = spr_CHILDRidle;//idle
+	} else if facingDir = -1 {
+		sprite_index = spr_CHILDLidle;//idle
+	}
+lastInput = input;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
